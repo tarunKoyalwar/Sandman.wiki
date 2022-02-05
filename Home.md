@@ -79,6 +79,8 @@ This Page has checklist that is unique for each project . This Checklist is inte
 
 This Page Obtains subdomains from active subdomains page and creates new checklist for each subdomain . It automatically converts cidr to ip addresses . This page has Organized View Which will group active subdomains based on tlds, Ip addresses based on their CIDR and other Ip addresses.
 
+To View all subs Use <- button available to left of Web CheckList Header.
+
 
 #  CheckList Structure
 
@@ -107,3 +109,7 @@ This section will only host the tool outputs returned from anytools we executed 
 ![ CheckList](https://github.com/tarunKoyalwar/Sandman/blob/main/screenshots/webchecklist.png)
 
 
+
+ ## CheckList Import & Export
+
+By Default When Application Loads It Fetches Global Org CheckList (using name : orgdefault) and Global Web CheckList (using name: default) . If Not Found App Uses Embedded template as sample data. For Any Project After Updating Your CheckList If you want to Set it as Global Just Export CheckLists under their respective names (org CheckList : orgdefault) and (web checklist : default ) .
